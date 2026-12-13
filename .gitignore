@@ -139,3 +139,6 @@ _gsdata_/
 # Google Slides files
 *.gslides
 *.gdoc
+
+# Windows folder settings
+desktop.ini
