@@ -1,8 +1,12 @@
+![Adamstown Community College logo](acc-logo.png)
+
+**Adamstown Community College** | TY Computing
+
 # Week 1: Secret Codes, Printables
 ### TY Computing | Make It, Break It, Build It
 
 Contents:
-1. Cipher wheel: separate file, `week-01-cipher-wheel.pdf` (one per pair, A4)
+1. Cipher wheels: laser cut in the Engineering room, one per pair, reused each year. A paper version, `week-01-cipher-wheel.pdf` (A4, one per pair), is kept as a backup
 2. Rating slip: the same slip is used every week. Print four to a page and cut
 3. Catch-up card: for students who miss Week 1
 
@@ -10,7 +14,7 @@ Contents:
 
 ## Rating slip (every week)
 
-| TY Computing rating slip | |
+| Adamstown Community College: TY Computing rating slip | |
 | --- | --- |
 | Name: | Week: |
 | Today's session: | |
@@ -19,11 +23,13 @@ Contents:
 | One thing I learned: | |
 | One thing I found hard: | |
 
-Keep your slips. In Week 3 you will use them to choose your track.
+Keep your slips. At the end of the taster weeks you will use them to choose your track.
 
 ---
 
 ## Catch-up card: Week 1, Secret Codes
+
+Adamstown Community College | TY Computing
 
 **You missed:** how a Caesar cipher works, and how to crack one in Python.
 **Time needed:** about 30 minutes. **Tool:** codepad.app

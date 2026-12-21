@@ -1,3 +1,7 @@
+![Adamstown Community College logo](acc-logo.png)
+
+**Adamstown Community College** | TY Computing
+
 # Week 1: Secret Codes, Teacher Notes
 ### TY Computing | Make It, Break It, Build It | NOT FOR DISTRIBUTION TO STUDENTS
 
@@ -5,37 +9,45 @@
 
 | Item | Detail |
 | --- | --- |
-| Session | Week 1 of 6, 2 hours. Stands alone, no prior TY Computing lesson needed |
+| Session | Week 1 of 8, 2 hours. Stands alone, no prior TY Computing lesson needed |
 | Big idea | A computer can encrypt a message in a few lines of code, and can crack a weak cipher just as easily |
 | Module outcomes | 1.1, 1.3, 2.1, 2.2 |
 | Tool | codepad.app (Python) |
-| Links to track | Taster for Code Breaker. Students who enjoy today should look at that track in Week 3 |
-| Pack | Slide deck (`week-01-secret-codes.pptx`), student worksheet, solutions sheet, cipher wheel PDF, rating slip and catch-up card |
+| Links to track | Taster for Code Breaker. Students who enjoy today should look at that track when choosing at the end of Week 4 |
+| Pack | Slide deck (`week-01-secret-codes.pptx`), student worksheet, solutions sheet, laser cut cipher wheels (made in the Engineering room), rating slip and catch-up card. Laser cutting file: `week-01-cipher-wheel-laser.svg`. The cipher wheel PDF is kept as a paper backup |
 
 ## Before the lesson
 
-- [ ] Print one cipher wheel per pair (`week-01-cipher-wheel.pdf`). Students need scissors and one split pin per pair. A pencil through both centres works if pins run out
+- [ ] Laser cut cipher wheels ready, one per pair. Count them out at the start and back in at the end. If a set is short, print the paper backup (`week-01-cipher-wheel.pdf`), which needs scissors and a split pin
+- [ ] Check the wheels match the slides: lowercase plaintext on the outer ring, capital ciphertext on the inner ring, index numbers 0 to 25 on the inner ring. If your design differs, adjust slide 2 and the hook script
 - [ ] Print rating slips, one per student. Print a few catch-up cards
 - [ ] Sticky notes, at least one per student, for the spy swap
 - [ ] In codepad.app, check that `input()` works in a Python file. If it does not, skip Modify 4.4 and have students change the variable values instead
 - [ ] Post the worksheet to Google Classroom so students can copy code from it
 
+## Laser cutting the wheels
+
+- File: `week-01-cipher-wheel-laser.svg`, 262 x 152 mm, units in mm. Both discs on one sheet: outer disc 140 mm, inner disc 104 mm
+- Layers by colour: **red** = cut, **blue** = score (ring and sector lines), **black** = engrave (letters, numbers, labels). All text is already converted to paths
+- Centre holes are 4.2 mm for an M4 bolt and wing nut, or a split pin. Change `HOLE` in the script or redraw the hole if you use a different fixing
+- 3 mm plywood or acrylic both work. Run engrave and score before the cut so the discs do not move
+
 ## Lesson plan
 
 | Time | Phase | What happens |
 | --- | --- | --- |
-| 0:00 to 0:10 | **Hook** | Pairs build cipher wheels (slide 2). Decode message 1 with the key given (slide 3). Then try message 2 with no key (slide 4) |
+| 0:00 to 0:10 | **Hook** | Hand out the laser cut cipher wheels and show how to set a key (slide 2). Decode message 1 with the key given (slide 3). Then try message 2 with no key (slide 4) |
 | 0:10 to 0:25 | **Input** | Slides 5 to 9: encryption, how the Caesar cipher works, keys and brute force, where encryption is used now, Scratch to Python |
 | 0:25 to 0:40 | **Predict and Run** | Slide 10 sets out the build and success criteria. Worksheet sections 1 and 2. Students predict on paper first, then type and run |
 | 0:40 to 0:55 | **Investigate** | Section 3. Stop the class after 3.5 to discuss the error before Modify |
 | 0:55 to 1:15 | **Modify** | Section 4. Model 4.2 on the board if more than a few students are stuck |
 | 1:15 to 1:40 | **Make** | Section 5. Spy swap at about 1:25, so most students have a working decoder first. Extensions for fast finishers |
 | 1:40 to 1:55 | **Show and tell** | Two or three students show their cracker cracking a swapped message. Ask: how long did the computer take, compared with you on the paper wheel? |
-| 1:55 to 2:00 | **Save point** | Slide 11. Screenshot and two line reflection posted to Classroom. Rating slip completed |
+| 1:55 to 2:00 | **Save point** | Slide 11. Screenshot and two line reflection posted to Classroom (these feed the Digital Showcase page in Weeks 7 and 8). Rating slip completed |
 
 ## Hook script
 
-1. **Build (3 min).** Cut out both discs, place the small one on top and push a split pin through the centres. The outer ring is the plaintext and the inner ring is the ciphertext.
+1. **Set up (3 min).** Hand out one wheel per pair. The outer ring is the plaintext and the inner ring is the ciphertext. Show how turning the inner disc sets the key, and point out the index numbers: the number under outer `a` is the key.
 2. **Message 1 (3 min).** Show slide 3: `zhofrph wr wb frpsxwlqj`, key 3. Turn the inner disc so `D` sits under outer `a` (a shift of 3), then find each ciphertext letter on the inner ring and read the outer letter. Answer: *welcome to ty computing*.
 3. **Message 2 (4 min).** Show slide 4: `aol aylhzbyl pz bukly aol klzr` with no key. Ask pairs to crack it. Most will try keys one at a time, which is a brute force attack, the idea students code later. Answer: *the treasure is under the desk* (key 7). Don't reveal it. Students crack it in code in Make 5.3.
 

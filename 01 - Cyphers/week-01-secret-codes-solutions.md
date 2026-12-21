@@ -1,3 +1,7 @@
+![Adamstown Community College logo](acc-logo.png)
+
+**Adamstown Community College** | TY Computing
+
 # Week 1: Secret Codes, Teacher Solutions Sheet
 ### NOT FOR DISTRIBUTION TO STUDENTS
 

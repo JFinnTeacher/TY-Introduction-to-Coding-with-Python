@@ -1,4 +1,6 @@
-> **Resource assumptions:** TY Computing, Week 1 of 6 | All students completed JC Coding | Introduction to text based Python | codepad.app | One sheet: core tasks for everyone, extensions at the end | Key terms box included | Separate teacher solutions sheet
+![Adamstown Community College logo](acc-logo.png)
+
+**Adamstown Community College** | TY Computing
 
 # Week 1: Secret Codes, Practical Worksheet
 ### TY Computing  |  Make It, Break It, Build It  |  Transition Year
@@ -146,6 +148,6 @@ aol aylhzbyl pz bukly aol klzr
 ## Save Point
 
 Before the end of class:
-1. Take a screenshot of your cracker's output showing the message you cracked.
-2. Post it to Google Classroom with two lines: **What worked?** and **What would I change?**
-3. Fill in your rating slip for today.
+
+
+1. Fill in your rating slip for today.
